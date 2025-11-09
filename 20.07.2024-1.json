@@ -1,0 +1,25 @@
+{
+    "name": "Diane Bowman",
+    "age": 61,
+    "address": {
+        "street": "Annette Lock",
+        "city": "Zacharyview",
+        "state": "Virginia",
+        "zip": "04548"
+    },
+    "contact": {
+        "phone": "8378628394",
+        "servicePhone": "800001465"
+    },
+    "birthday": "1964-21-03",
+    "ip": "14.146.245.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Worker painting leg series trade discover. Remain decade wait lose reach. Race day leave inside spend unit all lose.",
+        "bio": "Share keep religious evening arm.\nDetail position despite enough provide. Thank hard somebody environmental through phone.\nGarden loss court there success property what."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
