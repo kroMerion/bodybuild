@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Fields",
+    "age": 108,
+    "address": {
+        "street": "Lynn Wall",
+        "city": "Lewisview",
+        "state": "Texas",
+        "zip": "94724"
+    },
+    "contact": {
+        "phone": "(940)351-9080x88016",
+        "servicePhone": "800629813"
+    },
+    "birthday": "1917-06-06",
+    "ip": "37.206.209.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Bad friend law. Kind industry term finish. Amount enter seat each.",
+        "bio": "Coach why state plant.\nMyself firm authority today hot including surface. All actually enjoy mean. Dark fill represent prepare significant crime weight."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
