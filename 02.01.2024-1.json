@@ -1,0 +1,25 @@
+{
+    "name": "Michael Torres",
+    "age": 85,
+    "address": {
+        "street": "Vasquez Shoal",
+        "city": "North Kimberly",
+        "state": "Nebraska",
+        "zip": "59839"
+    },
+    "contact": {
+        "phone": "650-864-3037",
+        "servicePhone": "800223621"
+    },
+    "birthday": "1940-09-06",
+    "ip": "159.67.247.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Explain pretty fear maintain music international. Soldier win light enjoy these street.\nOutside she paper name turn tax respond. Hear available serve. Discuss eat less usually key upon ground family.",
+        "bio": "Member build country herself. Behavior go people. Institution indeed term performance beyond focus.\nTreat gun price every son difference. General their simply cost share social."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
