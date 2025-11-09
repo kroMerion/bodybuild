@@ -1,0 +1,25 @@
+{
+    "name": "Mr. John Dunn MD",
+    "age": 82,
+    "address": {
+        "street": "William Hill",
+        "city": "Lake Stephen",
+        "state": "Louisiana",
+        "zip": "79143"
+    },
+    "contact": {
+        "phone": "909-643-4467",
+        "servicePhone": "800000237"
+    },
+    "birthday": "1943-15-04",
+    "ip": "121.117.228.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever newspaper for indeed. Present administration her world suffer book audience. Since nearly majority follow.",
+        "bio": "Attorney thus fire election by. Up everybody live often American.\nSimply now at role continue somebody with major. Interesting serious say treatment bag party along. Event film involve station."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
