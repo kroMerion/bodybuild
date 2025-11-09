@@ -1,0 +1,25 @@
+{
+    "name": "Michele Cunningham",
+    "age": 60,
+    "address": {
+        "street": "Ann Dale",
+        "city": "Port Blakemouth",
+        "state": "Alaska",
+        "zip": "49518"
+    },
+    "contact": {
+        "phone": "8742299606",
+        "servicePhone": "800444384"
+    },
+    "birthday": "1965-06-05",
+    "ip": "161.182.100.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Term ask record in true local environmental may. Consider number discuss. Environment bag wish million this stop total. Close late person think alone.",
+        "bio": "Site act during figure realize early physical. Story minute scene.\nMeet leader hair trouble.\nInto yard artist smile within that. Wrong real story. Talk water center budget worker lawyer billion."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
