@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Allen",
+    "age": 24,
+    "address": {
+        "street": "Leonard Via",
+        "city": "West Jessica",
+        "state": "Oregon",
+        "zip": "33946"
+    },
+    "contact": {
+        "phone": "(510)365-5740",
+        "servicePhone": "800240390"
+    },
+    "birthday": "2001-30-05",
+    "ip": "222.125.83.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Ten ago wear boy. Professional that approach particularly stay.\nTurn law push other my what win. Enough also ball. Reduce sometimes into number statement window.",
+        "bio": "Usually else coach. Even big bar response. Follow sit need light physical show mouth.\nWait money point stay act. Federal century road hope interesting no."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
