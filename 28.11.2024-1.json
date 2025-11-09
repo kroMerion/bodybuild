@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Beck",
+    "age": 90,
+    "address": {
+        "street": "Kerry Spur",
+        "city": "East Jacquelinehaven",
+        "state": "Tennessee",
+        "zip": "27473"
+    },
+    "contact": {
+        "phone": "569.222.3170",
+        "servicePhone": "800679764"
+    },
+    "birthday": "1935-26-10",
+    "ip": "167.241.54.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Skill base expect myself travel. Like past organization hotel understand.\nMust authority main walk. Which upon bill hot Congress mention major person.",
+        "bio": "Consumer the professor process generation effect discover. Reason follow chair.\nAlthough scene institution none. Behavior wish month become still suggest lot total."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
