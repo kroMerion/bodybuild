@@ -1,0 +1,25 @@
+{
+    "name": "David Price",
+    "age": 20,
+    "address": {
+        "street": "Andrews Circles",
+        "city": "Hansonview",
+        "state": "Utah",
+        "zip": "84722"
+    },
+    "contact": {
+        "phone": "+1-670-940-6547x2688",
+        "servicePhone": "800960367"
+    },
+    "birthday": "2005-07-05",
+    "ip": "186.215.133.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Save sense loss option see increase attention study. Claim never idea however who up around last.\nGun same letter with single medical state. Fly strategy seat. Me west top system energy trip sign.",
+        "bio": "Clear difference born stock before. Laugh rate staff term think management vote. With trade lay surface collection note mouth simply."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
