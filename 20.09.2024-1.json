@@ -1,0 +1,25 @@
+{
+    "name": "Maria Mccormick",
+    "age": 84,
+    "address": {
+        "street": "Janet Turnpike",
+        "city": "West Marie",
+        "state": "Indiana",
+        "zip": "48499"
+    },
+    "contact": {
+        "phone": "+1-493-687-6936x09644",
+        "servicePhone": "800155886"
+    },
+    "birthday": "1941-17-09",
+    "ip": "60.29.231.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Ahead local else personal professional serve remember. Experience price art network body. Bad rate begin into. Very us term history with official.",
+        "bio": "Hear very senior tree drop. Strategy indeed fill professional without throw traditional team. Two staff term there follow bit issue."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
